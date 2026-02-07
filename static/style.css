@@ -1,0 +1,295 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body {
+    background-color: red !important;
+} */
+
+
+.navbar_color{
+    background-color: rgba(255, 0, 0, 0.792) !important;
+}
+.icon{
+    height: 50px;
+    width: 50px;
+    color: white;
+}
+.nav_class{
+    color: white !important;
+    font-size:20px;
+    font-weight: bold;
+}
+.banner_content{
+   background-color: red !important;
+
+}
+.banner_img{
+    width: 100%;
+    height: 82vh;
+}
+.banner-text{
+    font-size: 70px;
+    margin-top: 50px;
+    margin-left: 5%;
+    color: #ffda86;
+    font-weight: 400;
+    font-family: "Dancing Script", serif;
+}
+.banner-main{
+    margin-bottom: 30px;
+    margin-left: 5%;
+    font-family: Poppins, sans-serif;
+    font-size: 130px;
+    color: white;
+    font-weight: bolder;
+    line-height: 170px;
+}
+.container_con{
+    background-color:#ffda86;
+}
+/* .carddeck1{
+    width: 350px;
+    height: 200px;
+    padding-left: 0px;
+} */
+  /* .img_ban{
+    width: 150px;
+    height: 150px;
+     text-align: center;  
+     padding-top: 25px; 
+     padding-right: 10px; 
+ 
+} */
+ 
+.img_bann{
+    width: 200px;
+    height: 160px;
+    /* padding-top: 25px; */
+    /* padding-right: 10px; */
+}
+.carddeck2{
+    width: 550px ;
+    height: 245px;
+}
+.card-title{
+    font-family: "Dancing Script", serif;
+    font-size: 20px;
+    color: red;
+    font-weight: bolder;
+
+}
+.card-name{
+    font-family: "Anton SC", serif;
+    letter-spacing: 2px;
+    word-spacing: 3px;
+    
+}
+.card_data{
+    background: transparent !important;
+    border: 3px dotted  #ffda86 !important;
+}
+.containerc{
+    background-color: red;
+}
+.card-titlec{
+    color: white;
+    text-align: center
+}
+.card-textc{
+    color: #ffda86;
+    text-align: center
+}
+.top{
+    text-align: center;
+    color: red;
+    font-family:cursive;
+}
+.topsell{
+    text-align: center;
+    font-weight: bold;
+    font-size: xx-large;
+}
+.containp{
+    background-color: blanchedalmond;
+}
+.card_datap{
+    border: 1px solid grey;
+    border-radius: 25px;
+    box-shadow: darkgray;
+}
+.ionp{
+    float: right;
+    font-size: 60px;
+    color: rgba(255, 0, 0, 0.664);
+    margin-right: 2px;
+    margin-top: 0;
+    padding-top: 0;
+}
+.pfont{
+    font-size: 20px;
+    color: black;
+}
+.plast{
+    color: black;
+}
+.card-titlep{
+    color: red;
+    font-size: 20px;
+}
+.card-textp{
+    color: rgba(0, 0, 0, 0.801);
+}
+.card_data1{
+    background: transparent !important;
+    border: 3px dotted #ffda86;
+    border-top-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+
+}
+.card-title1{
+    color: #ffda86;
+    text-align: center;
+    font-weight: bolder;
+}
+.card-text1{
+    color: white;
+    text-align: center
+}
+.fast{
+   padding: 4px;
+   color: #ffda86;
+   font-family:cursive;
+
+}
+.pizza{
+    
+    color: white;
+    font-weight: bold;
+    font-size: 40px;
+}
+.design{
+  margin-right: 0;
+  padding-right: 0;
+  color: white;
+  font-weight: bolder;
+  margin-top: 3px;
+}
+.card_datas{
+    border: 2px solid red;
+    border-radius: 25px;
+}
+.slidepara{
+    word-spacing: 2px;
+    color: rgba(0, 0, 0, 0.836);
+    letter-spacing: 2px;
+   line-height: 25px;
+}
+.img-fluids{
+    border-radius: 50%;
+    float: left;
+}
+.card-titles{
+    clear: right;
+    color: balck;
+    font-weight: bolder;
+    font-size: 25px;
+    padding: 2px;
+}
+.ceo{
+    color: red;
+    padding: 2px;
+}
+.place{
+    color: white;
+}
+.logo{
+    text-align: center;
+}
+.right{
+   padding-left: 55px;
+   font-size: 30px;
+}
+.phone{
+    padding-left: 55px;
+    padding-top: 20px;
+    text-decoration: underline;
+}
+.our{
+    color: white;
+    padding-top: 20px;
+    padding-left: 55px;
+    padding-bottom: 20px;
+}
+.iconlist{
+    color: white;
+    line-height: 2.5;
+   padding-left: 65px;
+   
+}
+.list{
+    color: white;
+    padding-left: 65px;
+}
+.week{
+    color: white;
+    padding-left: 65px;
+}
+.iconall{
+    font-size: 20px;
+    letter-spacing: 5px;
+}
+.footer{
+    color: white;
+    padding-left: 65px;
+}
+hr{
+    border-bottom: 3px solid white;
+}
+.footer1{
+    color: white;
+    text-align: center;
+}
+.contact-font{
+    font-family: "Pacifico", cursive;;
+}
+
+@media only screen and (max-width:950px){
+    .contain_card,.contain2data,.contain1data{
+        display: grid !important;
+        grid-template-columns: auto auto !important;
+        gap: 10px;
+    }
+}
+
+@media only screen and (max-width:600px){
+    .contain_card,.contain2data,.contain1data{
+        display: grid !important;
+        grid-template-columns: auto !important;
+        gap: 18px;
+    }
+}
+@media only screen and (max-width:600px)
+
+{
+    .banner-text{
+        font-size: 40px;
+        margin-top: 10px;
+        margin-left: 5%;
+        color: #ffda86;
+        font-weight: bold;
+        font-family: "Dancing Script", serif;
+    }
+    .banner-main{
+        margin-bottom: 30px;
+        margin-left: 5%;
+        font-family: Poppins, sans-serif;
+        font-size: 45px;
+        color: white;
+        font-weight: bolder;
+        line-height: 70px;
+    }
+}
